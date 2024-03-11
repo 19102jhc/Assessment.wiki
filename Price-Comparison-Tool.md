@@ -1,0 +1,1 @@
+A price comparison tool where users can enter the amount of money they have on hand.  They then enter information on a list of products and the program automatically tells them the unit price for each item.  The program should also recommend the item which is the best value for money within the given budget.
